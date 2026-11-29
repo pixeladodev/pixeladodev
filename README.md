@@ -24,7 +24,7 @@ to download.
 
 - **[pixelado-cores](https://github.com/pixeladodev/pixelado-cores)** — the emulator cores Pixelado Party runs as
   separate programs (DS on BananaDS and melonDS, GBA on gpSP). GPL-3.0.
-- **BananaOS in Spanish** — I translated [BananaOS](https://github.com/JorreFog/BananaLinux) into Spanish and keep
+- **[BananaOS in Spanish](https://github.com/JorreFog/BananaLinux/pulls?q=is%3Apr+author%3Apixeladodev)** — I translated [BananaOS](https://github.com/JorreFog/BananaLinux) into Spanish and keep
   the translation up to date with every release.
 
 ## Handhelds
